@@ -15,7 +15,6 @@ summary: archives
 ---
 ```
 ### Edit content/search.md  
-You have to modify my configuration according to your own information.
 ```markdown
 ---
 title: "Search"
@@ -25,6 +24,7 @@ placeholder: "type keyword here"
 ---
 ```
 ### Edit config.yml
+You can change my configuration according to your personal preferences.
 ```yml
 baseURL: "https://mgmcn-blog.netlify.app/"
 title: MGMCN's blog
