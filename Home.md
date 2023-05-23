@@ -189,4 +189,5 @@ $ hugo server
 ```bash
 $ hugo new --kind post post_name
 ```
+When you finish editing the post, don't forget to set draft to false.
 # Done
