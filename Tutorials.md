@@ -3,7 +3,7 @@
 ```bash
 hugo new site Blog -f yml
 cd Blog
-git clone https://github.com/adityatelange/hugo-PaperMod themes/PaperMod --depth=1 --branch v6.0
+git clone https://github.com/adityatelange/hugo-PaperMod themes/PaperMod --depth=1 --branch v7.0
 ```
 ### Edit content/archives.md
 ```markdown
